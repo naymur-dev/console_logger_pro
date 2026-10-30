@@ -15,7 +15,6 @@
 *.ipr
 *.iws
 .idea/
-.vscode/
 
 # Flutter / Dart
 .dart_tool/
@@ -31,3 +30,5 @@ example/.flutter-plugins-dependencies
 # Symbolication & Obfuscation
 *.symbols
 *.map.json
+config.bat
+node_modules
